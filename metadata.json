@@ -1,0 +1,7 @@
+{
+  "name": "AudioStudio Pro",
+  "description": "A comprehensive web-based audio editing suite featuring vocal removal, MP3 to WAV conversion, precision audio cutting, and track joining.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
